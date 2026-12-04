@@ -45,7 +45,7 @@ A beginner-friendly terminal application that uses the Google Gemini API to summ
 
    ```text
    GEMINI_API_KEY=paste_your_key_here
-   GEMINI_MODEL=gemini-2.5-flash
+   GEMINI_MODEL=gemini-3.8-flash
    ```
 
    Never commit or share `.env`. The `.gitignore` file excludes it from Git.
