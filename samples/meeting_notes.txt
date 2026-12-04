@@ -1,0 +1,9 @@
+Project meeting notes
+
+The team reviewed the prototype and agreed that the first release should focus on uploading and summarizing plain text documents. PDF support will be considered in the next development phase.
+
+Priya will prepare three sample documents for testing by Friday. Arjun will review the user interface and suggest improvements. The project lead will document setup instructions and confirm that API credentials are stored in environment variables.
+
+The team identified two risks: free API usage limits and inconsistent output quality. To reduce these risks, testing should use short documents initially, include error handling, and compare generated summaries with the source text.
+
+The next meeting is scheduled for Tuesday at 3 PM.
