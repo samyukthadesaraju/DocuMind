@@ -1,0 +1,51 @@
+# Project Meeting Notes – Campus Connect App
+
+**Meeting Date:** December 8, 2026  
+**Project:** Campus Connect – Student Communication Platform  
+**Attendees:** Ananya (Project Lead), Rahul (Backend Developer), Priya (Frontend Developer), Karthik (UI/UX Designer), Neha (Database Developer)
+
+## 1. Project Overview
+
+The team discussed the development of Campus Connect, a platform designed to help college students access announcements, academic updates, event registrations, and campus-related information in one place.
+
+The initial launch is planned for February 15, 2027.
+
+## 2. Decisions Made
+
+- The team decided to build the application using React for the frontend and Python Flask for the backend.
+- PostgreSQL was selected as the primary database.
+- The first release will include student login, event announcements, event registration, and notifications.
+- The team agreed to postpone the messaging feature until a future release.
+- Weekly progress meetings will be held every Monday.
+- The application will initially be tested with 100 students before a wider launch.
+
+## 3. Action Items
+
+| Task | Assigned To | Deadline |
+|---|---|---|
+| Create the UI wireframes and dashboard design | Karthik | December 15, 2026 |
+| Develop the student login and authentication API | Rahul | December 20, 2026 |
+| Set up the PostgreSQL database and schema | Neha | December 18, 2026 |
+| Build the student dashboard and event listing pages | Priya | January 5, 2027 |
+| Prepare the project documentation | Ananya | January 10, 2027 |
+| Integrate frontend and backend | Rahul and Priya | January 20, 2027 |
+| Conduct initial testing with 100 students | Entire team | February 5, 2027 |
+
+## 4. Pending Questions and Unresolved Issues
+
+- The project budget has not yet been finalized.
+- The team has not decided where the application will be hosted.
+- It is unclear who will manage the notification service.
+- The security testing process still needs to be planned.
+- The team needs confirmation from the college administration before accessing student records.
+- No backup and disaster recovery strategy has been finalized.
+
+## 5. Next Steps
+
+Ananya will review the project timeline and follow up with the college administration regarding student data access.
+
+Rahul and Neha will coordinate on backend and database integration.
+
+The team will review the completed wireframes during the next Monday meeting.
+
+**Meeting Status:** In progress. Several technical and administrative decisions are still pending.
